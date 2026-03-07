@@ -52,3 +52,4 @@ cache/
 *.ckpt
 *.pt
 *.h5
+civicaconnect/
